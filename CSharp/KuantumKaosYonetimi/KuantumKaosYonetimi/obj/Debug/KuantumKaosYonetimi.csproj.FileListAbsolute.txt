@@ -1,0 +1,7 @@
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\KuantumKaosYonetimi.csproj.AssemblyReference.cache
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\KuantumKaosYonetimi.csproj.CoreCompileInputs.cache
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\KuantumKaosYonetimi.exe.config
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\KuantumKaosYonetimi.exe
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\bin\Debug\KuantumKaosYonetimi.pdb
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\KuantumKaosYonetimi.exe
+C:\Users\iremn\source\repos\KuantumKaosYonetimi\KuantumKaosYonetimi\obj\Debug\KuantumKaosYonetimi.pdb
